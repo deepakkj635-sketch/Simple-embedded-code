@@ -24,6 +24,6 @@ void main(void)
 
         HillHold_Update();
 
-        __delay_ms(10);
+        __delay_ms(10);//delay for 10ms 
     }
 }
